@@ -1,3 +1,5 @@
+![screenshot](docs/PROJET_SDL2/Images/Final.bmp)  
+
 # Turn-Based Tower Defense
 
 A turn-based tower defense game inspired by *Plants vs. Zombies*, written in C. It comes in two versions: a graphical one using SDL2, and an ASCII art one for the terminal. It was developed as a university project (L3 Computer Science).
