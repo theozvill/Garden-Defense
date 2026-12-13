@@ -1,21 +1,28 @@
-CC     = gcc
-CFLAGS = -Wall -Wextra -g
-SRC    = main.c $(wildcard src/*.c)
-OBJ    = $(SRC:.c=.o)
-TARGET = Jeu
+# Version terminal (ASCII). Aucune bibliotheque externe.
+
+CC       = gcc
+CFLAGS   = -Wall -Wextra -g -MMD -MP
+
+TARGET   = Jeu
+SRC      = main.c $(wildcard src/*.c)
+OBJ      = $(SRC:%.c=obj/%.o)
 
 all: $(TARGET)
 
 $(TARGET): $(OBJ)
 	$(CC) $(OBJ) -o $@
 
-%.o: %.c
+obj/%.o: %.c
+	@mkdir -p $(dir $@)
 	$(CC) $(CFLAGS) -c $< -o $@
 
 valgrind: $(TARGET)
-	valgrind --leak-check=full ./$(TARGET)
+	valgrind --leak-check=full --show-leak-kinds=all ./$(TARGET)
 
 clean:
-	rm -f $(OBJ) $(TARGET)
+	rm -rf obj $(TARGET)
 
-.PHONY: all clean valgrind
+# Dependances sur les .h generees par -MMD
+-include $(OBJ:.o=.d)
+
+.PHONY: all valgrind clean

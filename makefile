@@ -1,4 +1,14 @@
-all: sdl ascii
+# Makefile racine : pilote les deux versions du jeu.
+#   make          -> compile la version ASCII (aucune dependance)
+#   make sdl      -> compile la version SDL2
+#   make ascii    -> compile la version ASCII
+#   make all      -> compile les deux versions
+#   make valgrind -> lance la version ASCII sous Valgrind
+#   make clean    -> supprime les fichiers generes
+
+.DEFAULT_GOAL := ascii
+
+all: ascii sdl
 
 sdl:
 	$(MAKE) -C PROJET_SDL2

@@ -3,6 +3,7 @@
 #include <stdio.h>
 #include <stdlib.h>
 #include <time.h>
+#include <unistd.h>
 #include "src/jeu.h"
 #include "src/etudiants.h"
 #include "src/tourelles.h"
@@ -31,7 +32,12 @@ int main(){
         printf("Le jeu va se fermer.\n");
         STOP(jeu);
     }
-    //
+    
+    char *base = SDL_GetBasePath();
+    if (base) {
+        chdir(base);
+        SDL_free(base);
+    }
 
 
     tab_texture = malloc(sizeof(SDL_Texture*));
