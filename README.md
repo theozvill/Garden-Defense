@@ -93,5 +93,5 @@ Valgrind is not available on every system (it does not support recent macOS vers
 
 ## Authors
 
-Théo Zoghbi: [github.com/theozvill](https://github.com/theozvill)
+Théo Zoghbi: [github.com/theozvill](https://github.com/theozvill)  
 Iliam Souami: [github.com/Iliamsou](https://github.com/Iliamsou)
