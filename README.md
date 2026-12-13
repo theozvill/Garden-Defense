@@ -1,4 +1,4 @@
-![screenshot](docs/PROJET_SDL2/Images/Final.bmp)  
+![screenshot](PROJET_SDL2/Images/Final.bmp)  
 
 # Turn-Based Tower Defense
 
