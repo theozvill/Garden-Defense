@@ -5,7 +5,7 @@
 
 A turn-based tower defense game inspired by *Plants vs. Zombies*, written in C. It comes in two versions: a graphical one using SDL2, and an ASCII art one for the terminal. It was developed as a university project (L3 Computer Science).
 
-The project description is in `dev.pdf`. It needs a C compiler (`gcc`) and `make`. SDL2 is only required for the graphical version.
+The project description is in `dev.pdf` (in french). It needs a C compiler (`gcc`) and `make`. SDL2 is only required for the graphical version.
 
 ## Running it
 
