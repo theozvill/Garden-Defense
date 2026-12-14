@@ -92,7 +92,7 @@ Valgrind is not available on every system (it does not support recent macOS vers
 | `PROJET_ASCII/` | The terminal version (its own `makefile`) |
 | `main.c` | Entry point of each version: menu and game loop |
 | `src/` | The game logic (grid, turrets, enemies, turns, save and scores) and, in the SDL2 version, the display |
-| `dev.pdf` | Project description and development report |
+| `dev.pdf` | Project description and development report (in french)|
 
 ## Authors
 
